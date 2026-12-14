@@ -1,4 +1,7 @@
 {
-  "selected": "starter_reward",
-  "metric": "validation exact-match count"
+  "selected": "warm_grpo_low",
+  "metric": "validation exact-match count among GRPO checkpoints",
+  "test_csv_sha256": "e6aef6e74ef55bb5f5d4f6e7bd4ede4b980bf4777b1ea8e964eb149403f54218",
+  "predictions": 600,
+  "replay_matches": true
 }

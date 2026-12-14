@@ -1,0 +1,17 @@
+{
+  "trainable": 540672,
+  "steps": 339,
+  "selected_epoch": 2,
+  "seconds": 371.0454197069921,
+  "peak_driver_bytes": 5487951872,
+  "rank": 8,
+  "targets": [
+    "q_proj",
+    "v_proj"
+  ],
+  "epochs": 3,
+  "batch": 16,
+  "lr": 0.0002,
+  "seed": 42,
+  "device": "mps"
+}

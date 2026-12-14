@@ -1,0 +1,511 @@
+{
+  "selected": "warm_grpo_low",
+  "test_csv_sha256": "e6aef6e74ef55bb5f5d4f6e7bd4ede4b980bf4777b1ea8e964eb149403f54218",
+  "validation": {
+    "Frozen Qwen": {
+      "all": {
+        "n": 300,
+        "correct": 140,
+        "valid": 298
+      },
+      "easy": {
+        "n": 100,
+        "correct": 95,
+        "valid": 99
+      },
+      "medium": {
+        "n": 100,
+        "correct": 42,
+        "valid": 99
+      },
+      "hard": {
+        "n": 100,
+        "correct": 3,
+        "valid": 100
+      }
+    },
+    "GRPO, starter reward": {
+      "all": {
+        "n": 300,
+        "correct": 145,
+        "valid": 300
+      },
+      "easy": {
+        "n": 100,
+        "correct": 97,
+        "valid": 100
+      },
+      "medium": {
+        "n": 100,
+        "correct": 45,
+        "valid": 100
+      },
+      "hard": {
+        "n": 100,
+        "correct": 3,
+        "valid": 100
+      }
+    },
+    "GRPO, exact-only reward": {
+      "all": {
+        "n": 300,
+        "correct": 144,
+        "valid": 298
+      },
+      "easy": {
+        "n": 100,
+        "correct": 97,
+        "valid": 99
+      },
+      "medium": {
+        "n": 100,
+        "correct": 44,
+        "valid": 99
+      },
+      "hard": {
+        "n": 100,
+        "correct": 3,
+        "valid": 100
+      }
+    },
+    "SFT only": {
+      "all": {
+        "n": 300,
+        "correct": 179,
+        "valid": 300
+      },
+      "easy": {
+        "n": 100,
+        "correct": 100,
+        "valid": 100
+      },
+      "medium": {
+        "n": 100,
+        "correct": 71,
+        "valid": 100
+      },
+      "hard": {
+        "n": 100,
+        "correct": 8,
+        "valid": 100
+      }
+    },
+    "SFT + GRPO": {
+      "all": {
+        "n": 300,
+        "correct": 174,
+        "valid": 300
+      },
+      "easy": {
+        "n": 100,
+        "correct": 100,
+        "valid": 100
+      },
+      "medium": {
+        "n": 100,
+        "correct": 68,
+        "valid": 100
+      },
+      "hard": {
+        "n": 100,
+        "correct": 6,
+        "valid": 100
+      }
+    },
+    "SFT + GRPO, lower LR": {
+      "all": {
+        "n": 300,
+        "correct": 177,
+        "valid": 300
+      },
+      "easy": {
+        "n": 100,
+        "correct": 100,
+        "valid": 100
+      },
+      "medium": {
+        "n": 100,
+        "correct": 70,
+        "valid": 100
+      },
+      "hard": {
+        "n": 100,
+        "correct": 7,
+        "valid": 100
+      }
+    }
+  },
+  "training": {
+    "GRPO, starter reward": {
+      "tag": "starter_reward",
+      "seed": 42,
+      "device": "mps",
+      "host": "macOS-26.6-arm64-arm-64bit-Mach-O",
+      "torch": "2.15.0",
+      "transformers": "4.57.6",
+      "peft": "0.17.1",
+      "steps": 150,
+      "trainable": 540672,
+      "total_including_adapter": 494573440,
+      "partial_reward": 0.1,
+      "training_seconds": 326.35355270901346,
+      "peak_step_end_mps_driver_bytes": 3518758912
+    },
+    "GRPO, exact-only reward": {
+      "tag": "exact_reward",
+      "seed": 42,
+      "device": "mps",
+      "host": "macOS-26.6-arm64-arm-64bit-Mach-O",
+      "torch": "2.15.0",
+      "transformers": "4.57.6",
+      "peft": "0.17.1",
+      "steps": 150,
+      "trainable": 540672,
+      "total_including_adapter": 494573440,
+      "partial_reward": 0.0,
+      "training_seconds": 320.7443239580025,
+      "peak_step_end_mps_driver_bytes": 3552313344
+    },
+    "SFT only": {
+      "trainable": 540672,
+      "steps": 339,
+      "selected_epoch": 2,
+      "seconds": 371.0454197069921,
+      "peak_driver_bytes": 5487951872,
+      "rank": 8,
+      "targets": [
+        "q_proj",
+        "v_proj"
+      ],
+      "epochs": 3,
+      "batch": 16,
+      "lr": 0.0002,
+      "seed": 42,
+      "device": "mps"
+    },
+    "SFT + GRPO": {
+      "trainable": 540672,
+      "selected_step": 50,
+      "steps": 150,
+      "seconds": 203.19152925000526,
+      "peak_driver_bytes": 5613813760,
+      "rank": 8,
+      "targets": [
+        "q_proj",
+        "v_proj"
+      ],
+      "seed": 42,
+      "device": "mps"
+    },
+    "SFT + GRPO, lower LR": {
+      "trainable": 540672,
+      "selected_step": 50,
+      "steps": 50,
+      "seconds": 72.71330933299032,
+      "peak_driver_bytes": 1396375552,
+      "lr": 5e-06,
+      "schedule_steps": 150,
+      "rank": 8,
+      "targets": [
+        "q_proj",
+        "v_proj"
+      ],
+      "seed": 42,
+      "device": "mps"
+    }
+  },
+  "by_expression_form": {
+    "base": {
+      "Subtraction": {
+        "n": 50,
+        "correct": 46
+      },
+      "Multiplication": {
+        "n": 50,
+        "correct": 40
+      },
+      "Product minus term": {
+        "n": 50,
+        "correct": 1
+      },
+      "Add with multiplication": {
+        "n": 50,
+        "correct": 2
+      },
+      "Addition": {
+        "n": 50,
+        "correct": 49
+      },
+      "Parenthesized product": {
+        "n": 50,
+        "correct": 2
+      }
+    },
+    "starter_reward": {
+      "Subtraction": {
+        "n": 50,
+        "correct": 48
+      },
+      "Multiplication": {
+        "n": 50,
+        "correct": 43
+      },
+      "Product minus term": {
+        "n": 50,
+        "correct": 1
+      },
+      "Add with multiplication": {
+        "n": 50,
+        "correct": 2
+      },
+      "Addition": {
+        "n": 50,
+        "correct": 49
+      },
+      "Parenthesized product": {
+        "n": 50,
+        "correct": 2
+      }
+    },
+    "exact_reward": {
+      "Subtraction": {
+        "n": 50,
+        "correct": 48
+      },
+      "Multiplication": {
+        "n": 50,
+        "correct": 42
+      },
+      "Product minus term": {
+        "n": 50,
+        "correct": 1
+      },
+      "Add with multiplication": {
+        "n": 50,
+        "correct": 2
+      },
+      "Addition": {
+        "n": 50,
+        "correct": 49
+      },
+      "Parenthesized product": {
+        "n": 50,
+        "correct": 2
+      }
+    },
+    "sft": {
+      "Subtraction": {
+        "n": 50,
+        "correct": 50
+      },
+      "Multiplication": {
+        "n": 50,
+        "correct": 50
+      },
+      "Product minus term": {
+        "n": 50,
+        "correct": 1
+      },
+      "Add with multiplication": {
+        "n": 50,
+        "correct": 21
+      },
+      "Addition": {
+        "n": 50,
+        "correct": 50
+      },
+      "Parenthesized product": {
+        "n": 50,
+        "correct": 7
+      }
+    },
+    "warm_grpo": {
+      "Subtraction": {
+        "n": 50,
+        "correct": 50
+      },
+      "Multiplication": {
+        "n": 50,
+        "correct": 49
+      },
+      "Product minus term": {
+        "n": 50,
+        "correct": 1
+      },
+      "Add with multiplication": {
+        "n": 50,
+        "correct": 19
+      },
+      "Addition": {
+        "n": 50,
+        "correct": 50
+      },
+      "Parenthesized product": {
+        "n": 50,
+        "correct": 5
+      }
+    },
+    "warm_grpo_low": {
+      "Subtraction": {
+        "n": 50,
+        "correct": 50
+      },
+      "Multiplication": {
+        "n": 50,
+        "correct": 50
+      },
+      "Product minus term": {
+        "n": 50,
+        "correct": 1
+      },
+      "Add with multiplication": {
+        "n": 50,
+        "correct": 20
+      },
+      "Addition": {
+        "n": 50,
+        "correct": 50
+      },
+      "Parenthesized product": {
+        "n": 50,
+        "correct": 6
+      }
+    }
+  },
+  "sft_epochs": {
+    "sft_epoch_1.metrics.json": {
+      "all": {
+        "n": 300,
+        "correct": 169,
+        "valid": 300
+      },
+      "easy": {
+        "n": 100,
+        "correct": 99,
+        "valid": 100
+      },
+      "medium": {
+        "n": 100,
+        "correct": 65,
+        "valid": 100
+      },
+      "hard": {
+        "n": 100,
+        "correct": 5,
+        "valid": 100
+      }
+    },
+    "sft_epoch_2.metrics.json": {
+      "all": {
+        "n": 300,
+        "correct": 179,
+        "valid": 300
+      },
+      "easy": {
+        "n": 100,
+        "correct": 100,
+        "valid": 100
+      },
+      "medium": {
+        "n": 100,
+        "correct": 71,
+        "valid": 100
+      },
+      "hard": {
+        "n": 100,
+        "correct": 8,
+        "valid": 100
+      }
+    },
+    "sft_epoch_3.metrics.json": {
+      "all": {
+        "n": 300,
+        "correct": 177,
+        "valid": 300
+      },
+      "easy": {
+        "n": 100,
+        "correct": 100,
+        "valid": 100
+      },
+      "medium": {
+        "n": 100,
+        "correct": 70,
+        "valid": 100
+      },
+      "hard": {
+        "n": 100,
+        "correct": 7,
+        "valid": 100
+      }
+    }
+  },
+  "warm_grpo_steps": {
+    "grpo_step_50.metrics.json": {
+      "all": {
+        "n": 300,
+        "correct": 174,
+        "valid": 300
+      },
+      "easy": {
+        "n": 100,
+        "correct": 100,
+        "valid": 100
+      },
+      "medium": {
+        "n": 100,
+        "correct": 68,
+        "valid": 100
+      },
+      "hard": {
+        "n": 100,
+        "correct": 6,
+        "valid": 100
+      }
+    },
+    "grpo_step_100.metrics.json": {
+      "all": {
+        "n": 300,
+        "correct": 173,
+        "valid": 300
+      },
+      "easy": {
+        "n": 100,
+        "correct": 100,
+        "valid": 100
+      },
+      "medium": {
+        "n": 100,
+        "correct": 67,
+        "valid": 100
+      },
+      "hard": {
+        "n": 100,
+        "correct": 6,
+        "valid": 100
+      }
+    },
+    "grpo_step_150.metrics.json": {
+      "all": {
+        "n": 300,
+        "correct": 173,
+        "valid": 300
+      },
+      "easy": {
+        "n": 100,
+        "correct": 100,
+        "valid": 100
+      },
+      "medium": {
+        "n": 100,
+        "correct": 67,
+        "valid": 100
+      },
+      "hard": {
+        "n": 100,
+        "correct": 6,
+        "valid": 100
+      }
+    }
+  }
+}

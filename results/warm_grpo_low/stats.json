@@ -1,0 +1,16 @@
+{
+  "trainable": 540672,
+  "selected_step": 50,
+  "steps": 50,
+  "seconds": 72.71330933299032,
+  "peak_driver_bytes": 1396375552,
+  "lr": 5e-06,
+  "schedule_steps": 150,
+  "rank": 8,
+  "targets": [
+    "q_proj",
+    "v_proj"
+  ],
+  "seed": 42,
+  "device": "mps"
+}

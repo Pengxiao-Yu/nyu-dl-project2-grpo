@@ -1,0 +1,22 @@
+{
+  "all": {
+    "n": 300,
+    "correct": 179,
+    "valid": 300
+  },
+  "easy": {
+    "n": 100,
+    "correct": 100,
+    "valid": 100
+  },
+  "medium": {
+    "n": 100,
+    "correct": 71,
+    "valid": 100
+  },
+  "hard": {
+    "n": 100,
+    "correct": 8,
+    "valid": 100
+  }
+}
