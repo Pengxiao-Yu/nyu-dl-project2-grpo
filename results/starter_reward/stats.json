@@ -1,0 +1,15 @@
+{
+  "tag": "starter_reward",
+  "seed": 42,
+  "device": "mps",
+  "host": "macOS-26.6-arm64-arm-64bit-Mach-O",
+  "torch": "2.15.0",
+  "transformers": "4.57.6",
+  "peft": "0.17.1",
+  "steps": 150,
+  "trainable": 540672,
+  "total_including_adapter": 494573440,
+  "partial_reward": 0.1,
+  "training_seconds": 326.35355270901346,
+  "peak_step_end_mps_driver_bytes": 3518758912
+}
